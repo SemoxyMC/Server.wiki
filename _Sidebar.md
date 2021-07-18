@@ -4,5 +4,4 @@
 
   [Servers](https://github.com/SemoxyMC/Server/wiki/Servers)
 
-  [Account]
-(https://github.com/SemoxyMC/Server/wiki/Account)
+  [Account](https://github.com/SemoxyMC/Server/wiki/Account)
