@@ -49,3 +49,10 @@ The addon system is currently getting refactored.
 |-|-|-|
 |mods|Boolean|whether this server supports mods|
 |plugins|Boolean|whether this server supports plugins|
+
+**Example Server Object**
+```json
+{
+  "to": "do"
+}
+```
