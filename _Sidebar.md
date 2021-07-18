@@ -6,14 +6,6 @@
 
 &nbsp;&nbsp;Request/ Response Format
 
-&nbsp;&nbsp;Models
-
-&nbsp;&nbsp;&nbsp;&nbsp;[Servers](https://github.com/SemoxyMC/Server/wiki/Servers)
-
-&nbsp;&nbsp;&nbsp;&nbsp;[Account](https://github.com/SemoxyMC/Server/wiki/Account)
-
-&nbsp;&nbsp;&nbsp;&nbsp;Addons
-
 &nbsp;&nbsp;Endpoints
 
 &nbsp;&nbsp;&nbsp;&nbsp;Server
