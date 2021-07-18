@@ -1,4 +1,6 @@
-[API](https://github.com/SemoxyMC/Server/wiki)
+[Home](https://github.com/SemoxyMC/Server/wiki)
+
+[API](https://github.com/SemoxyMC/Server/wiki/API)
 
 &nbsp;&nbsp;[Authentication](https://github.com/SemoxyMC/Server/wiki/Authorization)
 
