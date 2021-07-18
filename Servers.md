@@ -1,1 +1,1 @@
-## The server Model
+## The Server Model
