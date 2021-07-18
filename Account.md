@@ -1,1 +1,1 @@
-## Account Endpoints
+## Account Model
