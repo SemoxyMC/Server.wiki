@@ -1,4 +1,4 @@
-# Authorization
+# Authentication
 
 The API requires you to login if you want to access protected endpoints. Currently only one account is possible, but later an admin can create as many accounts as needed.
 
