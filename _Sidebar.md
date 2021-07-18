@@ -6,7 +6,7 @@
 
 &nbsp;&nbsp;Request/ Response Format
 
-&nbsp;&nbsp;Endpoints
+&nbsp;&nbsp;Resources
 
 &nbsp;&nbsp;&nbsp;&nbsp;[Server](https://github.com/SemoxyMC/Server/wiki/Server)
 
