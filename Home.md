@@ -1,6 +1,6 @@
 # Semoxy API Documentation
-Welcome to the documentation of the 
- Semoxy API.
+**Welcome to the documentation of the 
+ Semoxy API.**
 
 This documentation is for those who want to help developing Semoxy or write external automation for their minecraft servers.
 
