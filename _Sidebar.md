@@ -8,9 +8,9 @@
 
 &nbsp;&nbsp;Endpoints
 
-&nbsp;&nbsp;&nbsp;&nbsp;Server
+&nbsp;&nbsp;&nbsp;&nbsp;[Server](https://github.com/SemoxyMC/Server/wiki/Server)
 
-&nbsp;&nbsp;&nbsp;&nbsp;Account
+&nbsp;&nbsp;&nbsp;&nbsp;[Account](https://github.com/SemoxyMC/Server/wiki/Account)
 
 &nbsp;&nbsp;&nbsp;&nbsp;Misc
 
