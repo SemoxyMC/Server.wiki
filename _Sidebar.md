@@ -2,7 +2,7 @@
 
 [API](https://github.com/SemoxyMC/Server/wiki/API)
 
-&nbsp;&nbsp;[Authentication](https://github.com/SemoxyMC/Server/wiki/Authorization)
+&nbsp;&nbsp;[Authentication](https://github.com/SemoxyMC/Server/wiki/Authentication)
 
 &nbsp;&nbsp;Request/ Response Format
 
