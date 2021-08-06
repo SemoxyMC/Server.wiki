@@ -20,6 +20,7 @@ A server object represents a minecraft server that can be run using this semoxy 
 |javaVersion|String|the java version that is used to run the server. Possible values can be obtained with `GET /config`|
 |supports|SupportedAddons|the types of addons supported by this server|
 |consoleOut|Array[String]|all lines that have been printed to the console by now|
+|description|Optional[String]|a short description of this server|
 
 **OnlineStatus Enum**
 
